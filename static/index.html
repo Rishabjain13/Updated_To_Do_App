@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>ToDoApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="user">
+            <img src="user.avif" alt="User Image" class="image">
+            <h2>Rishab Jain</h2>
+            <p>rishabjain87723@gmail.com</p>
+            <button class="logout">Logout</button>
+        </div>
+        <nav>
+            <a href="#">Dashboard</a>
+            <a href="#">My Tasks</a>
+            <a href="#">Calender</a>
+            <a href="#">Completed</a>
+            <a href="#">Settings</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+
+        <header class="top">
+            <div>
+                <h1>TodoApp</h1>
+                <p id="todayDate"></p>
+            </div>
+
+            <div class="header-actions">
+                <input id="taskInput" type="text" placeholder="Task title">
+
+                <select id="prioritySelect">
+                    <option>High</option>
+                    <option selected>Medium</option>
+                    <option>Low</option>
+                </select>
+
+                <button class="add">+ Add Task</button>
+            </div>
+        </header>
+
+        <section class="stats">
+            <div class="green">Task Done <span id="doneCount">0</span></div>
+            <div class="orange">Pending <span id="pendingCount">0</span></div>
+            <div class="red">Overdue <span id="overdueCount">0</span></div>
+        </section>
+
+        <section class="tasks">
+            <h2>My Tasks</h2>
+            <div id="todayTasks"></div>
+        </section>
+
+        <section class="taskcompleted">
+            <h2>Completed</h2>
+            <div id="completedTasks"></div>
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

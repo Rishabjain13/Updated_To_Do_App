@@ -1,0 +1,180 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.app{
+    display: flex;
+    height: 100vh;
+
+}
+.sidebar{
+    background: white;
+    padding:20px;
+    
+
+}
+.sidebar a{
+    color: black;
+    text-decoration: none;
+    display: grid;
+    grid-template-rows: repeat(5,10px);
+    padding: 6px 6px;
+
+}
+.user{
+    text-align: center;
+    margin-bottom: 10px;
+    
+
+}
+.image{
+    width: 120px;
+}
+
+.logout{
+    background-color: rgb(157, 18, 18);
+    color: white;
+    padding: 10px 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+
+}
+.content{
+    background-color: rgb(224, 229, 246);
+    flex: 1;
+
+}
+.top{
+    color: rgb(63, 63, 181);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding: 15px 20px;
+
+}
+
+.header-actions input{
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+
+}
+.add{
+    background-color:rgb(63, 63, 181);
+    color: white;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: none;
+
+}
+.stats{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+    padding: 20px;
+
+}
+.green{
+    background-color: rgb(51, 159, 123);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+
+}
+.orange{
+    background-color: rgb(190, 116, 25);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+
+}
+.red{
+    background-color: rgb(157, 18, 18);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+
+}
+.tasks{
+    padding: 25px;
+    margin-bottom: 30px;
+
+}
+.task{
+    display: grid;
+    grid-template-columns: 30px 1fr 90px 60px 60px;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #ddd;   
+
+}
+.title{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+}
+#prioritySelect {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: none;
+    
+}
+
+.high{
+    background-color: rgb(157, 18, 18) ;
+    color: white;
+    padding: 4px 6px;
+    border-radius: 8px;
+    text-align: center;
+    border: none;
+
+}
+.medium{
+    background-color: rgb(190, 116, 25) ;
+    color: white;
+    padding: 4px 6px;
+    border-radius: 8px;
+    text-align: center;
+    border: none;
+
+}
+.low{
+    background-color: rgb(51, 159, 123) ;
+    color: white;
+    padding: 4px 6px;
+    border-radius: 8px;
+    text-align: center;
+    border: none;
+
+}
+.edit{
+    border: none;
+    cursor: pointer;
+    padding: 4px 6px;
+    border-radius: 8px;
+    text-align: center;
+    background: transparent;
+
+}
+.delete{
+    border: none;
+    cursor: pointer;
+    padding: 4px 6px;
+    border-radius: 8px;
+    text-align: center;
+    background: transparent;
+
+}
+.taskcompleted{
+    padding: 20px;
+    
+}
